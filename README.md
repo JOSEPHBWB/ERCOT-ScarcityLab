@@ -23,7 +23,7 @@ also relies on price spreads for its own energy-arbitrage opportunity.
 | Share of RT battery value earned on the 10 best days | 45.4% | 17.1% | Value moved out of the tail |
 
 *2025 SCED values cover the pre-RTC+B period only (through December 4). All SCED quantities are realized outcomes used to
-explain prices, never forecast inputs. Battery figures assume perfect foresight and zero daily start/end state of charge.*
+explain prices, never forecast inputs. RT settlement prices cover 2022–2025; 2026 analysis uses System Lambda and fuel mix, not RT settlement prices. Battery figures assume perfect foresight and zero daily start/end state of charge.*
 
 ## Findings
 
@@ -84,14 +84,6 @@ fees and price impact, so it is an **ex-post energy-only opportunity**, not real
 - Remaining spikes are short and arise at different net-load levels; ramping and outages are possible explanations, not established causes; DA price ranking already captures most of the risky hours (53–80% of spike hours fall in the day's top-3 DA hours).
 - Storage contributes increasingly to evening supply. Its own growth is a first-order input for any ERCOT price or battery-revenue view.
 
-## Scope and limits
-
-- **Explanatory, not predictive.** Reserves, adders and System Lambda are realized SCED outcomes and are not used as forecast features.
-- Fixed-net-load reserve comparisons are descriptive regressions; weather, outages, thermal fleet and interconnection are not controlled.
-- Associations between storage growth, reserves and the disappearance of spikes are not causal estimates.
-- 2026 real-time settlement prices have no annual archive yet; 2026 is analysed through System Lambda and fuel mix only.
-- No claim of out-of-sample trading alpha is made.
-
 ## Replication
 
 ```bash
@@ -112,7 +104,7 @@ but cannot regenerate them without downloading the sources. Rebuilding and check
 | ERCOT Fuel Mix Report (IntGenbyFuel) and Native Load archives | 2022 – Sep 2026 |
 
 Field notes and data-quality issues: [`docs/OFFICIAL_DATA_PRODUCTS.md`](docs/OFFICIAL_DATA_PRODUCTS.md).
-Full tables and caveats: [`docs/AUDIT_FINDINGS.md`](docs/AUDIT_FINDINGS.md).
+Full research methodology, descriptive regression assumptions, data coverage and numerical tables: [`docs/AUDIT_FINDINGS.md`](docs/AUDIT_FINDINGS.md).
 
 ## Repository layout
 
